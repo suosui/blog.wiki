@@ -1,16 +1,17 @@
-1 前提：ubuntu 已配置node环境
-`apt-get install node`
-`apt-get install npm`
-`npm install -g pm2`
+#  前提：ubuntu 已配置node环境
+apt-get install node
+apt-get install npm
+npm install -g pm2
 
-3 拉取代码
+# 拉取代码
 mkdir /etc/projects
 cd /etc/projects
 git clone https://github.com/suosui/lego-bak.git lego-back
 cd lego-back
 npm install
 
-2 创建app.json 到~/.pm2 目录下。内容如下：
+# 创建app.json 到~/.pm2 目录下
+内容如下：
 {
   "apps" : [{
   "name"        : "lego-bak",
@@ -27,6 +28,6 @@ npm install
    }
   ]
 }
-3 启动项目
+# 启动项目
 pm2 start ~/.pm2/app.json --env production
 pm2 list
