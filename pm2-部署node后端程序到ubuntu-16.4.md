@@ -10,22 +10,23 @@
 * npm install
 ### 创建app.json 到~/.pm2 目录下
 内容如下：
-` {`
-   `"apps" : [{`
-   `"name"        : "lego-bak",`
-     `"script"      : "bin/www",`
-     `"args"        : ["--toto=heya coco", "-d", "1"],`
-     `"watch"       : true,`
-     `"node_args"   : "--harmony",`
-     `"merge_logs"  : true,`
-     `"cwd"         : "/etc/projects/lego-bak",`
-     `"env": {`
-       `"NODE_ENV": "production",`
-       `"AWESOME_SERVICE_API_TOKEN": "xxx"`
-     `}`
-    `}`
-   `]`
- `}`
+{
+  "apps" : [{
+
+  "name"        : "lego-bak",
+    "script"      : "bin/www",
+    "args"        : ["--toto=heya coco", "-d", "1"],
+    "watch"       : true,
+    "node_args"   : "--harmony",
+    "merge_logs"  : true,
+    "cwd"         : "/etc/projects/lego-bak",
+    "env": {
+      "NODE_ENV": "production",
+      "AWESOME_SERVICE_API_TOKEN": "xxx"
+    }
+   }
+  ]
+}
 ### 启动项目
 * pm2 start ~/.pm2/app.json --env production
 * pm2 list
