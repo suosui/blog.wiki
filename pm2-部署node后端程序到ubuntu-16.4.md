@@ -1,7 +1,7 @@
 ### 前提：ubuntu 已配置node环境
-apt-get install node
-apt-get install npm
-npm install -g pm2
+**apt-get install node**
+**apt-get install npm**
+**npm install -g pm2**
 ### 拉取代码
 mkdir /etc/projects
 cd /etc/projects
