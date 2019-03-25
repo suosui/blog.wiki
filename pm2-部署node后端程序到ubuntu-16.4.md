@@ -29,5 +29,5 @@
   ]
 }
 ### 启动项目
-* pm2 start ~/.pm2/app.json --env production
+* pm2 start ~/app.json --env production
 * pm2 list
