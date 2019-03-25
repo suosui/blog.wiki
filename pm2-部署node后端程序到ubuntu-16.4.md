@@ -2,7 +2,7 @@
 * curl -sL https://deb.nodesource.com/setup_11.x | sudo -E bash -
 * apt-get install -y nodejs
 * apt-get install npm
-* npm install -g pm2
+* npm install pm2@latest -g
 ### 拉取代码
 * mkdir /etc/projects
 * cd /etc/projects
