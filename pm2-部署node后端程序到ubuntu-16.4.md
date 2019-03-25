@@ -1,6 +1,6 @@
 ### 前提：ubuntu 已配置node环境
 * curl -sL https://deb.nodesource.com/setup_11.x | sudo -E bash -
-* sudo apt-get install -y nodejs
+* apt-get install -y nodejs
 * apt-get install npm
 * npm install -g pm2
 ### 拉取代码
