@@ -13,10 +13,8 @@
 内容如下：
 {
   "apps" : [{
-
   "name"        : "lego-bak",
     "script"      : "bin/www",
-    "args"        : ["--toto=heya coco", "-d", "1"],
     "watch"       : true,
     "node_args"   : "--harmony",
     "merge_logs"  : true,
