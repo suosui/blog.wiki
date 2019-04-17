@@ -1,1 +1,1 @@
-Welcome to the blog wiki!
+记录日常技术总结
