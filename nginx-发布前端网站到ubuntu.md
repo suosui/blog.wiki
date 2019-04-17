@@ -12,7 +12,7 @@ vi default
 ### 3 创建项目代码目录
 
 mkdir projects
-cd projects
+&& cd projects
 
 ### 4 拉取远程代码到服务器
 
