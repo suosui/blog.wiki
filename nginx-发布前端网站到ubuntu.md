@@ -17,8 +17,8 @@ mkdir projects
 ### 4 拉取远程代码到服务器
 
 git clone https://github.com/suosui/lego.git
-cd lego
-npm install
+&& cd lego
+&& npm install
 
 ### 5 构建项目
 
