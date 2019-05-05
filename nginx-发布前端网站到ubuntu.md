@@ -7,7 +7,7 @@ cd /etc/nginx/sites-enabled
 ### 2 编辑配置
 
 vi default
-更改 root /var/www/html -> root /var/www/dist
+更改 "root /var/www/html" to "root /var/www/lego/dist"
 
 ### 3 创建项目代码目录
 
