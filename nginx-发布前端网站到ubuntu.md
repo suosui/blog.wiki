@@ -27,7 +27,9 @@
 ### 6 构建的目录复制到nginx 指定目录当中
 
 `\cp -r dist/ /var/www/lego/dist/`
+### 7 查看nginx配置是否正确
+`systemctl status nginx.service`
 
-### 7 重启nginx
+### 8 重启nginx
 
 `service nginx restart`
