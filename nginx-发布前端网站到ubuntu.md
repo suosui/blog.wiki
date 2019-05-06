@@ -16,7 +16,7 @@
 
 ### 4 拉取远程代码到服务器
 
-`git clone https://github.com/suosui/lego.git`
+`git clone https://github.com/suosui/lego.git
 && cd lego
 && npm install`
 
