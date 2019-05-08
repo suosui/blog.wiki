@@ -73,3 +73,4 @@ server {
 　　　　　　return 301 https://www.test.com$request_uri; #需修改的内容    
    　　　}    
 }
+### 参考自：https://www.jianshu.com/p/3c67562b88a5 作者：无关山
