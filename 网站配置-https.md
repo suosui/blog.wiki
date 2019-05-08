@@ -2,6 +2,7 @@
 * 已经配置好了http协议能够访问的网站
 * ubuntu 16.4 (其他版本同样适用)
 * 已经配置好域名
+* 假设你的域名是 www.test.com
 ## 创建letsencrypt.conf
 * `vi /etc/nginx/snippets/letsencrypt.conf`
 * 添加    
@@ -43,7 +44,7 @@
 　　sudo apt-get update    
 　　sudo apt-get install certbot
 ## certbot执行对域名的认证
-`certbot certonly --webroot --agree-tos --no-eff-email --email yourname@163.com -w /var/www/letsencrypt -d www.mydomain.com`
+`certbot certonly --webroot --agree-tos --no-eff-email --email yourname@163.com -w /var/www/letsencrypt -d www.test.com`
 ## 修改https配置(403端口)
 server {   
 　　　server_name www.test.com;   
