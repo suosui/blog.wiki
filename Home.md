@@ -7,6 +7,8 @@
 * [nvm版本管理并下载相关node版本](https://github.com/suosui/blog/wiki/NVM%E7%89%88%E6%9C%AC%E7%AE%A1%E7%90%86%E5%B9%B6%E4%B8%8B%E8%BD%BD%E7%9B%B8%E5%85%B3node%E7%89%88%E6%9C%AC)
 * [网站配置 https  (nginx服务器)](https://github.com/suosui/blog/wiki/%E7%BD%91%E7%AB%99%E9%85%8D%E7%BD%AE-https)
 
+### 设计模式
+
 ### 开发当中遇到的问题
 
 * [issue](https://github.com/suosui/blog/issues)
