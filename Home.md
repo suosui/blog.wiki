@@ -8,7 +8,7 @@
 * [网站配置 https  (nginx服务器)](https://github.com/suosui/blog/wiki/%E7%BD%91%E7%AB%99%E9%85%8D%E7%BD%AE-https)
 
 ### 设计模式
-
+* [单例模式](https://github.com/suosui/blog/wiki/%E5%8D%95%E4%BE%8B%E6%A8%A1%E5%BC%8F)
 ### 开发当中遇到的问题
 
 * [issue](https://github.com/suosui/blog/issues)
