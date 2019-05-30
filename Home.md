@@ -14,3 +14,4 @@
 * [issue](https://github.com/suosui/blog/issues)               
                   
 ### 杂七杂八
+* [Window 10 使用画图3D：人物描边 && 替换背景图](https://github.com/suosui/blog/wiki/Window-10-%E4%BD%BF%E7%94%A8%E7%94%BB%E5%9B%BE3D%EF%BC%9A%E4%BA%BA%E7%89%A9%E6%8F%8F%E8%BE%B9-&&-%E6%9B%BF%E6%8D%A2%E8%83%8C%E6%99%AF%E5%9B%BE)
