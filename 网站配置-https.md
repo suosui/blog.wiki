@@ -58,9 +58,14 @@ server {
         
 　　　root /var/www/html;    
 　　　index index.html;    
-　　　location / {    
-　　　　　　　try_files $uri $uri/ =404;    
-　　　}   　  
+　    location / {    
+        root /var/www/lego/dist;    
+        index index.html;    
+        try_files $uri $uri/ /index.html;     
+    }    
+    location /api/{    
+            proxy_pass http://45.76.30.117:3000;    
+        }       　  
 }
 ## 强制http重定向到https
 server {    
