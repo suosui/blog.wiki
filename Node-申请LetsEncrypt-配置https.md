@@ -38,4 +38,7 @@ app.get('/', function(req, res) {
 　　　} else {    
 　　　　　res.send("This is HTTP Server")    
 　　　}    
-})    
+})
+### 4 通过http和https访问
+`http://www.legosbak.cloud`
+`https:///www.legosbak.cloud`
