@@ -8,3 +8,5 @@
 　　mysql -u root -p    
 　　grant all on *.* to root@'your ip' identified by 'your pass' with grant option;    
 　　flush privileges;
+### 重启
+　　service mysql restart
