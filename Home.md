@@ -5,6 +5,7 @@
 * [pm2 部署node后端程序到ubuntu 16.4](https://github.com/suosui/blog/wiki/pm2-%E9%83%A8%E7%BD%B2node%E5%90%8E%E7%AB%AF%E7%A8%8B%E5%BA%8F%E5%88%B0ubuntu-16.4)
 * [rabbitMq async/await](https://gist.github.com/suosui/f2d57b4a814738ee06b7e856d49d917d)
 * [防止刷接口](https://gist.github.com/suosui/da4af7c1e67fd14e72ecab8fe0ccbd1d)
+* [检查token](https://gist.github.com/suosui/39cb99fb83806796cbe8b80425c0b689)
 #### 　安装依赖
 * [ubuntu 安装 mysql](https://github.com/suosui/blog/wiki/ubuntu-%E5%AE%89%E8%A3%85-mysql)
 * [ubuntu 安装 mongodb](https://github.com/suosui/blog/wiki/ubuntu-%E5%AE%89%E8%A3%85-mongdb)
