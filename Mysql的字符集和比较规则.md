@@ -1,1 +1,1 @@
-[扫码购册](https://raw.githubusercontent.com/wiki/suosui/blog/images/3Ddraw/1.png)
+![扫码购册](![1](https://raw.githubusercontent.com/wiki/suosui/blog/images/juejin/mysql.png))
