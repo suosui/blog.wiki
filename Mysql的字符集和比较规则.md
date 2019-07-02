@@ -1,1 +1,0 @@
-![扫码](https://raw.githubusercontent.com/wiki/suosui/blog/images/juejin/mysql.png)
