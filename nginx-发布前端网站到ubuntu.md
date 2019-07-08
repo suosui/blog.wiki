@@ -1,4 +1,4 @@
-前提：ubuntu 已经配置 nodejs 环境和 npm
+前提：ubuntu 已经配置 nodejs 环境和 npm  [链接](https://github.com/suosui/blog/wiki/NVM%E7%89%88%E6%9C%AC%E7%AE%A1%E7%90%86%E5%B9%B6%E4%B8%8B%E8%BD%BD%E7%9B%B8%E5%85%B3node%E7%89%88%E6%9C%AC)
 
 ### 1 进入到服务器目录进入到nginx目录
 
