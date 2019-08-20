@@ -10,7 +10,6 @@
 * [避免async/await地狱](https://github.com/suosui/blog/wiki/%E5%A6%82%E4%BD%95%E9%81%BF%E5%85%8Dasync-awati%E5%9C%B0%E7%8B%B1)
 #### 　Git
 * [合并reportories](https://github.com/suosui/blog/wiki/%E5%90%88%E5%B9%B6reportories)
-#### 　[MySQL 是怎样运行的：从根儿上理解 MySQL - 读书笔记]()
 #### 　安装依赖
 * [ubuntu 安装 mysql](https://github.com/suosui/blog/wiki/ubuntu-%E5%AE%89%E8%A3%85-mysql)
 * [ubuntu 安装 mongodb](https://github.com/suosui/blog/wiki/ubuntu-%E5%AE%89%E8%A3%85-mongdb)
