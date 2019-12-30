@@ -23,5 +23,5 @@
 
 `cnpm install express-async-errors --save`
 
-`var express = require('express');`    
+`const express = require('express');`    
 `require('express-async-errors');`
