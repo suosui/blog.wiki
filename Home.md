@@ -21,6 +21,7 @@
 ### 设计模式
 * [单例模式](https://gist.github.com/suosui/f4c0d6e3b6fbea5e9b2918b21675fda9)
 * [工厂模式](https://gist.github.com/suosui/bcba6fadd661b1ff1f9072305e7d0705)
+* [策略模式](https://gist.github.com/suosui/a62b5a0bc2b1dc3287ebbbeed324d529)
 ### 开发当中遇到的问题
 
 * [issue](https://github.com/suosui/blog/issues)               
