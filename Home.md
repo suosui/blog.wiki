@@ -20,7 +20,7 @@
 * [node 申请LetsEncrypt 配置https ](https://github.com/suosui/blog/wiki/node-%E7%94%B3%E8%AF%B7LetsEncrypt-%E9%85%8D%E7%BD%AEhttps)
 ### 设计模式
 * [单例模式](https://github.com/suosui/blog/wiki/%E5%8D%95%E4%BE%8B%E6%A8%A1%E5%BC%8F)
-* [工厂模式]()
+* [工厂模式](https://gist.github.com/suosui/bcba6fadd661b1ff1f9072305e7d0705)
 ### 开发当中遇到的问题
 
 * [issue](https://github.com/suosui/blog/issues)               
