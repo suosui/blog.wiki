@@ -22,6 +22,8 @@
 * [单例模式](https://gist.github.com/suosui/f4c0d6e3b6fbea5e9b2918b21675fda9)
 * [工厂模式](https://gist.github.com/suosui/bcba6fadd661b1ff1f9072305e7d0705)
 * [策略模式](https://gist.github.com/suosui/a62b5a0bc2b1dc3287ebbbeed324d529)
+### 算法
+* [利用Array.splice(index,len) 删除数组的某些元素。如有更简单的方法，请赐教](https://juejin.im/pin/5e5a8e7ff265da57fc4abfdd)
 ### 开发当中遇到的问题
 
 * [issue](https://github.com/suosui/blog/issues)               
