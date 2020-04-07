@@ -25,7 +25,7 @@
 ### 算法
 * [利用Array.splice(index,len) 删除数组的某些元素](https://juejin.im/pin/5e5a8e7ff265da57fc4abfdd)
 ### HTTP    
-* [GET和POST的区别](https://juejin.im/pin/5e5a8e7ff265da57fc4abfdd)
+* [GET和POST的区别](https://github.com/suosui/blog/wiki/GET%E5%92%8CPOST%E7%9A%84%E5%8C%BA%E5%88%AB)
 
 ### 开发当中遇到的问题
 
