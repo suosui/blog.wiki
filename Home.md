@@ -24,7 +24,8 @@
 * [策略模式](https://gist.github.com/suosui/a62b5a0bc2b1dc3287ebbbeed324d529)
 ### 算法
 * [利用Array.splice(index,len) 删除数组的某些元素](https://juejin.im/pin/5e5a8e7ff265da57fc4abfdd)
-### HTTP
+### HTTP    
+* [GET和POST的区别](https://juejin.im/pin/5e5a8e7ff265da57fc4abfdd)
 
 ### 开发当中遇到的问题
 
