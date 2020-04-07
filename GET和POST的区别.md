@@ -9,6 +9,7 @@
 * GET比POST更不安全，因为参数直接暴露在URL上，所以不能用来传递敏感信息。
 * GET参数通过URL传递，POST放在Request body中。    
 
-**本质区别**
+**本质区别**    
+
 GET：浏览器发送一次请求。1 header和data一并发送出去，服务器响应200（返回数据）。
 POST：浏览器发送两次请求。1 发送header，服务器响应100 continue，2 再发送data，服务器响应200 ok（返回数据）。
