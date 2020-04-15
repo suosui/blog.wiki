@@ -1,6 +1,6 @@
 
 ### 编程
-#####     ES6
+#####  ES6
 * [rabbitMq async/await](https://gist.github.com/suosui/f2d57b4a814738ee06b7e856d49d917d)
 * [防止刷接口](https://gist.github.com/suosui/da4af7c1e67fd14e72ecab8fe0ccbd1d)
 * [检查token](https://gist.github.com/suosui/39cb99fb83806796cbe8b80425c0b689)
