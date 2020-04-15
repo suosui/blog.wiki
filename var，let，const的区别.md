@@ -8,4 +8,7 @@
 **函数和块**  
 　　函数：function(){}    
 　　块：{}    
-　　**var是函数作用域。let和const是块级作用域**。块级作用域的例子：for(){}, while(){}, switch(){}
+　　**var是函数作用域。let和const是块级作用域**。块级作用域的例子：for(){}, while(){}, switch(){}    
+**重复声明**   
+　　var 可以被重复声明，后声明的会覆盖之前的声明。   
+　　let，const 不可以被重复声明。const 不可以被重复赋值。
