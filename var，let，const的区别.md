@@ -3,9 +3,9 @@
 　　js引擎会把上述语句分成2阶段。var a; (编译阶段) 和 a = 2;(执行阶段), 即 声明是在编译阶段，赋值操作是在执行阶段。编译阶段我们的代码会变成这样：    
 　　var a;    
 　　a = 2; (等待被执行)    
-像是变量被“移动”到了最上面。这就叫**变量提升**。而let和const则不会出现变量提升。
+像是变量被“移动”到了最上面。这就叫**变量提升**。而let和const则不会出现变量提升。    
 **暂时性死区**   
-   因为var会变量提升，而let,const不会变量提升。所以let,const存在暂时性死区。即在let,const 变量声明之前提前调用该变量。let,const 会报Reference Error。
+   因为var会变量提升，而let,const不会变量提升。所以let,const存在暂时性死区。即在let,const 变量声明之前提前调用该变量。let,const 会报Reference Error。    
 **函数和块**  
 　　函数：function(){}    
 　　块：{}    
