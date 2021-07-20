@@ -3,7 +3,7 @@
 #####  JS
 * [总结](https://github.com/suosui/blog/wiki/JS-%E6%80%BB%E7%BB%93)
 #####  ES6
-* [var，let，const](https://github.com/suosui/blog/wiki/var%EF%BC%8Clet%EF%BC%8Cconst%E7%9A%84%E5%8C%BA%E5%88%AB)
+* [var，let，const](https://github.com/suosui/blog/wiki/var%EF%BC%8Clet%EF%BC%8Cconst)
 #####  Redis
 #####  其他
 * [rabbitMq async/await](https://gist.github.com/suosui/f2d57b4a814738ee06b7e856d49d917d)
