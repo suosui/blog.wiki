@@ -4,6 +4,7 @@
 * [总结](https://github.com/suosui/blog/wiki/JS-%E6%80%BB%E7%BB%93)
 #####  ES6
 * [var，let，const](https://github.com/suosui/blog/wiki/var%EF%BC%8Clet%EF%BC%8Cconst%E7%9A%84%E5%8C%BA%E5%88%AB)
+#####  Redis
 #####  其他
 * [rabbitMq async/await](https://gist.github.com/suosui/f2d57b4a814738ee06b7e856d49d917d)
 * [防止刷接口](https://gist.github.com/suosui/da4af7c1e67fd14e72ecab8fe0ccbd1d)
