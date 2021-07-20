@@ -5,6 +5,7 @@
 #####  ES6
 * [var，let，const](https://github.com/suosui/blog/wiki/var%EF%BC%8Clet%EF%BC%8Cconst)
 #####  Redis
+* [缓存雪崩，缓存穿透，缓存击穿](https://github.com/suosui/blog/wiki/var%EF%BC%8Clet%EF%BC%8Cconst)
 #####  其他
 * [rabbitMq async/await](https://gist.github.com/suosui/f2d57b4a814738ee06b7e856d49d917d)
 * [防止刷接口](https://gist.github.com/suosui/da4af7c1e67fd14e72ecab8fe0ccbd1d)
