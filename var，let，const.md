@@ -5,7 +5,13 @@
 　　a = 2; (等待被执行)    
 像是变量被“移动”到了最上面。这就叫**变量提升**。而let和const则不会出现变量提升。    
 ### 暂时性死区 
-   因为var会变量提升，而let,const不会变量提升。所以let,const存在暂时性死区。即在let,const 变量声明之前提前调用该变量。let,const 会报Reference Error。    
+   因为var会变量提升，而let,const不会变量提升。所以let,const存在暂时性死区。即在let,const 变量声明之前提前调用该变量。let,const 会报Reference Error。  
+   暂时性死区意味着typeof不会100%安全。    
+
+     etc: typeof(x) //reference error     
+          let x   
+     但是typeof一个未被声明的变量反而不会报错。    
+
 ### 函数和块  
 　　函数：function(){}    
 　　块：{}    
@@ -13,4 +19,6 @@
 ### 重复声明   
 　　var 可以被重复声明，后声明的会覆盖之前的声明。   
 　　let，const 不可以被重复声明。const 不可以被重复赋值。
+### typeof
+   
 
