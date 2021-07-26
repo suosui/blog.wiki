@@ -7,7 +7,7 @@
 #####  Redis
 * [缓存雪崩，缓存穿透，缓存击穿](https://github.com/suosui/blog/wiki/%E7%BC%93%E5%AD%98%E9%9B%AA%E5%B4%A9%EF%BC%8C%E7%BC%93%E5%AD%98%E7%A9%BF%E9%80%8F%EF%BC%8C%E7%BC%93%E5%AD%98%E5%87%BB%E7%A9%BF)
 * [分布式锁](https://github.com/suosui/blog/wiki/%E5%88%86%E5%B8%83%E5%BC%8F%E9%94%81)
-* [分布式锁性能提升](https://github.com/suosui/blog/wiki/%E5%88%86%E5%B8%83%E5%BC%8F%E9%94%81)
+* [分布式锁性能提升（分段锁）](https://github.com/suosui/blog/wiki/%E5%88%86%E5%B8%83%E5%BC%8F%E9%94%81)
 #####  其他
 * [rabbitMq async/await](https://gist.github.com/suosui/f2d57b4a814738ee06b7e856d49d917d)
 * [防止刷接口](https://gist.github.com/suosui/da4af7c1e67fd14e72ecab8fe0ccbd1d)
