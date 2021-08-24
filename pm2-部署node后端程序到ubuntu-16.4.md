@@ -11,6 +11,7 @@
 * npm install
 ### 创建app.json 到~/.pm2 目录下
 内容如下：
+```javascpirt
 {
   "apps" : [{
   "name"        : "lego-bak",
@@ -26,6 +27,8 @@
    }
   ]
 }
+```   
+
 ### 启动项目
 * pm2 start ~/app.json --env production
 * pm2 list
